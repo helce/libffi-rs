@@ -1,6 +1,6 @@
 # libffi-rs: Rust bindings for [libffi](https://sourceware.org/libffi/)
 
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/tov/libffi-rs/test.yml?branch=master)](https://github.com/tov/libffi-rs/actions)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/tov/libffi-rs/test.yml?branch=main)](https://github.com/tov/libffi-rs/actions)
 [![Documentation](https://img.shields.io/docsrs/libffi/latest)](https://docs.rs/libffi/latest/libffi/)
 [![Crates.io](https://img.shields.io/crates/v/libffi.svg?maxAge=2592000)](https://crates.io/crates/libffi)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE-MIT)
@@ -22,7 +22,7 @@ you can add
 
 ```toml
 [dependencies]
-libffi = "5.2.0"
+libffi = "5.3.0"
 ```
 
 to your `Cargo.toml`.
@@ -34,7 +34,7 @@ feature in your `Cargo.toml`:
 
 ```toml
 [dependencies]
-libffi = { version = "5.2.0", features = ["system"] }
+libffi = { version = "5.3.0", features = ["system"] }
 ```
 
 See [the `libffi-sys` documentation] for more information about how it

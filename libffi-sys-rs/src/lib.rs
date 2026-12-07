@@ -1,4 +1,4 @@
-#![doc(html_root_url = "https://docs.rs/libffi-sys/4.2.2")]
+#![doc(html_root_url = "https://docs.rs/libffi-sys/4.2.3")]
 //! Low-level Rust bindings for [libffi](https://sourceware.org/libffi/)
 //!
 //! The C libffi library provides two main facilities: assembling calls
@@ -30,14 +30,14 @@
 //!
 //! ```toml
 //! [dependencies]
-//! libffi-sys = "4.2.2"
+//! libffi-sys = "4.2.3"
 //! ```
 //!
 //! to your `Cargo.toml`. If you want to use your system C libffi, then
 //!
 //! ```toml
 //! [dependencies.libffi-sys]
-//! version = "4.2.2"
+//! version = "4.2.3"
 //! features = ["system"]
 //! ```
 //!
@@ -204,6 +204,13 @@ pub struct ffi_cif {
     pub loongarch_nfixedargs: c_uint,
     #[cfg(target_arch = "loongarch64")]
     pub loongarch_unused: c_uint,
+    #[cfg(any(
+        target_arch = "mips",
+        target_arch = "mips32r6",
+        target_arch = "mips64",
+        target_arch = "mips64r6"
+    ))]
+    pub rstruct_flag: c_uint,
     #[cfg(any(
         target_arch = "mips",
         target_arch = "mips32r6",
